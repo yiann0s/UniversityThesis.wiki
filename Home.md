@@ -1,0 +1,1 @@
+![navigation and rating example](https://media.giphy.com/media/cdjNrpSVT5Xmse0AVn/giphy.gif)
